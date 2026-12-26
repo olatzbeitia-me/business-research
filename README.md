@@ -40,10 +40,16 @@ Each session's scan lives in [`reports/`](./reports), dated.
 | 2026-07-21 | [reports/2026-07-21-real-revenue-case-studies.md](./reports/2026-07-21-real-revenue-case-studies.md) | **Named businesses + verified revenue** — Emily Odio-Sutton ($560k POD), Pretty Arrow ($125k), Jess Morton (£118k Vinted) |
 | 2026-07-21 | [reports/2026-07-21.md](./reports/2026-07-21.md) | Model overview — UGC creator · Etsy digital downloads · Vinted flipping |
 
+## Templates
+
+Ready-to-use spreadsheets for the reseller niche live in [`templates/`](./templates) — open any in Google Sheets in one click. Currently: a **Reseller Pricing Calculator** (target-profit → listing price, after fees/postage). See [`templates/README.md`](./templates/README.md).
+
 ## Structure
 
 ```
 reports/YYYY-MM-DD.md   One report per session
+templates/              Ready-to-use spreadsheets (Reseller Starter Bundle)
+notifications/          Emailed update payloads + send setup
 WATCHLIST.md            Models under monitoring for market updates
 README.md               This file — how the bot works + report index
 ```

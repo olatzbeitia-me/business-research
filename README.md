@@ -42,7 +42,7 @@ Each session's scan lives in [`reports/`](./reports), dated.
 
 ## Templates
 
-Ready-to-use spreadsheets for the reseller niche live in [`templates/`](./templates) — open any in Google Sheets in one click. Currently: a **Reseller Pricing Calculator** (target-profit → listing price, after fees/postage). See [`templates/README.md`](./templates/README.md).
+Ready-to-use spreadsheets for the reseller niche live in [`templates/`](./templates) — open any in Google Sheets in one click. The **Reseller Starter Bundle**: a **Profit & Inventory Tracker** (log items → auto profit/ROI/dashboard/tax) and a **Pricing Calculator** (target-profit → listing price, after fees/postage). See [`templates/README.md`](./templates/README.md).
 
 ## Structure
 
